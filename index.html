@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Grade Calculator</h1>
+    <p class="subtitle">Enter your percentage to find your grade</p>
+
+    <div class="input-box">
+        <input
+            type="number"
+            id="percentage"
+            placeholder="Enter Percentage"
+            min="0"
+            max="100"
+        >
+
+        <button onclick="checkGrade()">Check Grade</button>
+    </div>
+
+    <h2 id="result"></h2>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
